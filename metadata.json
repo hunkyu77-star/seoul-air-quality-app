@@ -1,0 +1,6 @@
+{
+  "name": "수제비누 공방 CAD GMP 설계기",
+  "description": "친환경 수제비누 제조공방의 2D CAD 평면도 설계, GMP 생산동선 최적화 및 안전기준 검증을 지원하는 인터랙티브 솔루션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
